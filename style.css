@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+header {
+  background: #4da6ff;  /* light blue */
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+nav a:hover {
+  color: #0059b3;  /* darker blue on hover */
+}
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.hero {
+  text-align: center;
+  padding: 40px;
+  background: #e6f3ff;   /* pale blue */
+}
+.hero button {
+  background: #4da6ff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.hero button:hover {
+  background: #0059b3;
+}
+.gallery {
+  text-align: center;
+  padding: 20px;
+}
+
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;   /* keeps things clean */
+  flex-direction: column;
+}
+
+.slider img {
+  width: 100%;        /* take full width of container */
+  max-width: 600px;   /* prevent too large images */
+  height: auto;       /* keep natural proportions */
+  display: none;
+  margin: auto;
+}
+
+.slider img.active {
+  display: block;
+}
+.contact {
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+form button {
+  background: #4da6ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+form button:hover {
+  background: #0059b3;
+}
+footer {
+  text-align: center;
+  background: #4da6ff;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+}
+/* Responsive */
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+  .slider img {
+    width: 100%;
+  }
+}
