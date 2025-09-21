@@ -27,6 +27,7 @@ Project-Folder/
 ├── script.js ← JavaScript file (slider + form validation)
 
 ├── README.md ← Project documentation
+
 │
 └── images/ ← Folder for all images
 
